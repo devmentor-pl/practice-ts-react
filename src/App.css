@@ -1,3 +1,33 @@
-body {
-  background: #dcdcdc;
+/* Jasny motyw */
+body.jasny {
+  background-color: #ffffff;
+  color: #222222;
+  transition: all 0.3s ease;
+}
+
+/* Ciemny motyw */
+body.ciemny {
+  background-color: #222222;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Styl przycisku toggle */
+button {
+  padding: 8px 16px;
+  margin: 16px 0;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+body.jasny button {
+  background-color: #eeeeee;
+  color: #222222;
+}
+
+body.ciemny button {
+  background-color: #555555;
+  color: #ffffff;
 }
